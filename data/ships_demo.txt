@@ -1,0 +1,4 @@
+Atlas Carrier:Container,4,radioactive,explosive:NYC:Rotterdam:1800
+Northwind Tanker:Tanker,-10,35,3,flammable,corrosive:NYC:Rotterdam:2100
+Prairie Livestock:Animals,300:Denver:Phoenix:1200
+Mercury Boxline:Container,2,toxic:NYC:Hamburg:900

@@ -1,0 +1,5 @@
+MedKits,NYC,Rotterdam,250,container
+FuelBatchA,NYC,Rotterdam,700,liquid,hazardous-flammable,mintemp=5,maxtemp=25
+BioWaste,NYC,Hamburg,200,container,hazardous-toxic
+ZooTransfer,Denver,Phoenix,450,animal
+PetFood,Denver,Phoenix,150,container
